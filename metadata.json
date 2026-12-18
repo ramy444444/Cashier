@@ -1,0 +1,6 @@
+{
+  "name": "كاشير — نظام نقاط البيع وإدارة المبيعات",
+  "description": "نظام نقاط بيع متكامل لإدارة المبيعات والفواتير والمخزون وتقارير المبيعات اليومية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
